@@ -77,14 +77,15 @@ Om voor de geschiedenis pagina voor elk jaartal een ander bijpassend thema te ma
 </details>
 
 <details><summary>Eerste ideeen</summary>
-Ik ben van plan om een audio equalizer te maken met knoppen die lijden naar andere paginas waar meer informatie staat over mijn onderwerp. Hierdoor wijk ik toch af van mijn originele idee om een meer club/concert achtige vormgeving te maken.
+Ik ben van plan om een audio-equalizer als uitgangspunt voor mijn website te gebruiken. De verschillende knoppen leiden naar aparte pagina’s met meer informatie over mijn onderwerp. Zo krijgt de bezoeker op een interactieve manier toegang tot de inhoud en voelt de website meer als één samenhangend geheel.
+
+Met deze keuze wijk ik af van mijn oorspronkelijke idee om de vormgeving vooral te laten lijken op een club of concert. 
 
 
 <img width="1164" height="1360" alt="image" src="https://github.com/user-attachments/assets/e89d5e64-89aa-4c6a-8cbb-9ea900c71c36" />
 <img width="848" height="1416" alt="image" src="https://github.com/user-attachments/assets/98deb4e3-a294-4426-ba66-204a05a7e4e4" />
 <img width="822" height="1349" alt="image" src="https://github.com/user-attachments/assets/5a698d74-76f2-4722-bbd0-838392224b44" />
 
-<img width="1062" height="1714" alt="image" src="https://github.com/user-attachments/assets/db35d686-eda9-4c5d-bbc2-091511be6ad7" />
 </details>
 
 <details><summary>Deep Dive</summary>
@@ -163,7 +164,9 @@ Mijn feedback was best positief, mijn idee voor de website vonden de docenten er
 <details><summary>Lees meer</summary>
 
 <details><summary>Nieuw idee</summary>
-Ik heb besloten om toch het audio equalizer idee niet door te zetten, omdat ik toch liever met mijn eerste idee verder wil, namelijk een club/elektronische geinspireerde website, omdat ik niet alleen wil focussen op de muziek zelf maar ook op de geschiedenis ervan en de sfeer goed laten overbrengen. Ik wil een soort donkere club/concert sfeer creeren door neon kleuren en fonts die echt een electronic music sfeer geeft. 
+Ik heb besloten om het idee met de audio-equalizer niet verder uit te werken. Ik wil liever teruggaan naar mijn oorspronkelijke idee: een website die is geïnspireerd op clubs en elektronische muziek. Daarmee kan ik namelijk niet alleen de muziek zelf laten zien, maar ook aandacht besteden aan de geschiedenis en de cultuur eromheen.
+
+Ik wil een donkere sfeer creëren die doet denken aan een club of concert. Neonkleuren en opvallende lettertypes moeten daarbij helpen om de energie van elektronische muziek over te brengen. Zo wil ik ervoor zorgen dat bezoekers niet alleen informatie over het onderwerp lezen, maar ook de sfeer en beleving van de elektronische muziekscene terugzien in het ontwerp.
 </details>
 
 <details><summary>Home pagina</summary>
@@ -238,8 +241,8 @@ Ik was helaas ziek.
 
 <details><summary>Fonts en animaties</summary>
 <img width="2552" height="1684" alt="image" src="https://github.com/user-attachments/assets/806e38a8-6462-4a7b-a785-e121b6e0a421" />
-Ik heb een clubachtige lettertype ingeladen en in mijn website gezet. Op de achtergrond heb ik met animaties verschillende engelse zinnen over elektronische muziek gezet, die over het scherm bewegen heen en weer, ik wil hierdoor een energieke en chaotische sfeer te creeeren.
-
+Ik heb een lettertype gekozen dat aansluit bij de sfeer van clubs en elektronische muziek. Daarnaast heb ik Engelse zinnen over elektronische muziek als bewegende teksten op de achtergrond geplaatst. De animaties geven de website meer dynamiek en zorgen voor een energieke, licht chaotische uitstraling. Zo sluit het ontwerp beter aan bij de sfeer die ik met mijn website wil overbrengen.
+  
 <img width="1209" height="803" alt="Screenshot 2026-10-17 at 17 16 36" src="https://github.com/user-attachments/assets/858b185e-1f55-41ab-88bd-9604d42584c7" />
 Ik heb op de achtergrond gradients gezet met behulp van de deepdive die een soortvan de bewegende clublichten moeten uitstralen. De gradients en de lettertype die heen en weer bewegen zorgen echt voor een club/concert gevoel.
 </details>
@@ -267,7 +270,7 @@ via tap, geluid en de pijltjes.
 
   <details><summary>Voorstel pagina</summary>
 <img width="3024" height="1556" alt="image" src="https://github.com/user-attachments/assets/6eae49c1-3d68-41c3-95d5-23911848ebde" />
-Voor mijn voorstel pagina heb ik een afbeelding van mijn gezicht in de app halftone gezet en met een stippen filter mijn gezicht bewerkt, hierdoor kreeg het een mysterieuze uitstraling. Voor de lettertype heb ik AlteHaasGrotesk gebruikt zodat de tekst leesbaar blijft en er niet te chaotisch uitziet. Ik heb met grid alles op de juiste plek gezet.
+Voor mijn voorstel pagina heb ik een afbeelding van mijn gezicht in de app halftone gezet en met een stippen filter mijn gezicht bewerkt, hierdoor kreeg het een mysterieuze uitstraling. Voor de lettertype heb ik AlteHaasGrotesk gebruikt zodat de tekst leesbaar blijft en er niet te chaotisch uitziet. Ik heb met grid alles op de juiste plek gezet. 
 </details>
 
 <details><summary>Geschiedenis pagina</summary>
@@ -363,7 +366,7 @@ Voor mij genoeg om het ontwerp een eigen karakter te geven, maar niet zoveel dat
 9 oktober
 <details><summary>Lees meer</summary>
 
-Ik vertel later nog over mijn songtekst alleen ik was op dit moment heel ziek en had ook een keelontsteking waardoor ik een beetje achterliep met de songtekst.
+Ik vertel in het kopje ' Song Lyrics process' nog over mijn songtekst alleen ik was op dit moment heel ziek en had ook een keelontsteking waardoor ik een beetje achterliep met de songtekst.
 
 <details><summary>Check out</summary>
 Welke variabelen van Seraphs gebruik je in de opmaak van je songtekst?
@@ -384,12 +387,6 @@ Ik zou bepaalde woorden waar een toon verschil is laten bewegen. ‘Down’ kan 
 <img width="2244" height="1406" alt="image" src="https://github.com/user-attachments/assets/85907094-6753-4dca-9200-400af5016a00" />
 
 Ik heb een tekening gemaakt waarin wisselvallig weer te zien is, dit betekent dat ik dit blok best chaotisch verliep. Mijn ideeen veranderden vaak, feedback verschilde en vanwege dat ik ziek was en een abses had heb ik ook veel gemist. Door al deze gebeurtenissen liep het soms best stroef, maar is het uiteindelijk wel gelukt.
-</details>
-
-<details><summary>Peerfeedback</summary>
-<img width="948" height="1192" alt="image" src="https://github.com/user-attachments/assets/568bee53-c6e1-4cf5-b12c-c3106426c826" />
-<img width="1012" height="748" alt="image" src="https://github.com/user-attachments/assets/479966b8-6783-4088-8c85-043b97218902" />
-Na feedback heb ik nog een font toegevoegd om het leesbaarder te maken, screenreader gefixt, home pagina responsive gemaakt en de dark/light mode gefixt.
 </details>
 
 <details><summary>Bi weekly geek 3</summary>
