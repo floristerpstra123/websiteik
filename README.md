@@ -624,6 +624,7 @@ Hier nog de link naar mijn codepen.
 <details><summary>bronnen</summary>
 https://www.dafont.com/theme.php?cat=302
 https://ai.google/ - Mijn AI zoekbalk staat aan in google, hieruit heb ik sommige informatie over elektronische muziek gehaald of vragen gesteld over mijn code als deze niet werkte en javascript. 
+Youtube: Op youtube heb ik nog onderzoek gedaan naar de geschiedenis van elektronische muziek.
 </details>
 
 
