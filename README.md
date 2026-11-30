@@ -428,7 +428,22 @@ Na feedback heb ik nog een font toegevoegd om het leesbaarder te maken, screenre
 <img width="1870" height="1062" alt="image" src="https://github.com/user-attachments/assets/789ef54c-9863-4a33-bbf6-641d66ed26f9" />
 Mijn stickers van de expositie, ik ben super tevreden met de stickers die ik heb gekregen, hiermee zie ik wel dat mensen doorhebben wat ik probeer uit te beelden. 
 </details>
+
+<details><summary>Reflectie</summary>
+Voor de laatste dag van het blok wil ik nog kort reflecteren op dit blok.
+
+Wat ging er goed dit blok?
+Ik heb echt progressie gemaakt met code, ik vind het nog steeds lastig maar ik beheer nu wel de basics. Ik kan visueel een sterke vormgeving maken door visuele hierarchie, ritme, grid etc. Ik ben heel blij met het eindproduct dat ik heb gemaakt.
+
+Wat ging er minder goed?
+Er was veel gebeurd naast studie waardoor ik best even achter liep met mijn schoolwerk. Ik vond het lastig om alles op tijd bij te houden. Ik vond code lastig, maar mijn klasgenoten en ander CMD leerlingen hebben mij hier goed mee geholpen. 
+
+Wat ga ik meenemen naar het volgende blok?
+Ik ga in het volgende blok op tijd beginnen, elke dag even te werken aan mijn opdracht en goed te itereren wat ik heb gedaan en wat ik heb aangepast. Ik ga beter mijn process uitleggen, omdat ik vaak hoor van docenten dat ik wat kort af ben met mijn teksten en niet heel duidelijk uitleg wat ik nou heb gedaan.
+
+</details>  
 </details>
+
 
 ## 2: Song Lyrics process
 <details><summary>Lees meer</summary>
