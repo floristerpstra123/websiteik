@@ -471,7 +471,7 @@ De animaties zijn dus niet alleen toegevoegd om de pagina te laten bewegen. Elk 
 <details><summary>Lees meer</summary>
 ## Homepagina
 
-<details><summary>Lees meer</summary>
+
 ### Wat staat erop?
 
 De homepagina moet meteen duidelijk maken waar de website over gaat. Daarom staat ‘Electronic music’ groot in beeld, met mijn naam eronder. Veel uitleg is hier niet nodig; daarvoor zijn de andere pagina’s. Een korte instructie verwijst naar de navigatie.
