@@ -142,7 +142,9 @@ gelijkheid.
 
 <details><summary>Retrospect</summary>
 Retrospect: 
-Ik ben mijn rettrospect kwijt, maar als tekening had ik een berg gemaakt met een pad die langzaam omhoog gaat. Dit moet laten zien dat ik nu nog onderaan het pad sta maar mijn reis naar boven begin, ik heb het naast school erg druk met werk dus daardoor liep ik een beetje achter en de code maakt me op dit moment een beetje bang omdat ik er nog niks van begrijp. Maar ik ben begonnen met brainstormen, code leren en het huiswerk maken en nu begin ik er meer in te raken.
+  <img width="2112" height="1518" alt="image" src="https://github.com/user-attachments/assets/5d8e8715-b2a6-4ed0-929b-800c6f51bb91" />
+
+Ik heb een berg gemaakt met een pad die langzaam omhoog gaat. Dit moet laten zien dat ik nu nog onderaan het pad sta maar mijn reis naar boven begin, ik heb het naast school erg druk met werk dus daardoor liep ik een beetje achter en de code maakt me op dit moment een beetje bang omdat ik er nog niks van begrijp. Maar ik ben begonnen met brainstormen, code leren en het huiswerk maken en nu begin ik er meer in te raken.
 </details>
 
 <details><summary>Feedback</summary>
