@@ -480,7 +480,7 @@ De animaties zijn dus niet alleen toegevoegd om de pagina te laten bewegen. Elk 
 </details>
 
 ## 3: Website opbouw code en vormgeving uitleg
-<details><summary>Lees meer</summary>
+<details><summary>Website opbouw</summary>
 ## Homepagina
 
 
@@ -616,15 +616,15 @@ Mijn stickers van de expositie, ik ben super tevreden met de stickers die ik heb
 
 </details>
 
+<details><summary>Codepen</summary>
 https://codepen.io/your-work?item_type=PEN
 Hier nog de link naar mijn codepen.
+</details>
 
-
-Bronnen:
+<details><summary>bronnen</summary>
 https://www.dafont.com/theme.php?cat=302
 https://ai.google/ - Mijn AI zoekbalk staat aan in google, hieruit heb ik sommige informatie over elektronische muziek gehaald of vragen gesteld over mijn code als deze niet werkte en javascript. 
-
-
+</details>
 
 
 
