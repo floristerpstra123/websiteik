@@ -4,9 +4,9 @@ Op basis van de ontvangen feedback heb ik mijn learning log aangepast. Bij elke 
 
 Ook het proces van het schrijven van de songtekst heb ik in een apart hoofdstuk opgenomen. Door een abces in mijn keel was ik een tijd ziek en kon ik de songtekst niet op tijdens die week doen, daarom heb ik dit onderdeel apart geplaatst, zodat het duidelijk te onderscheiden is van de rest van mijn verslag.
 
-1 - Process en checkouts
+### 1 - Process en checkouts
 
-2 - Lyrics process
+### 2 - Lyrics process
 
 3 - Website opbouw code en vormgeving uitleg
 
@@ -16,7 +16,7 @@ Ook het proces van het schrijven van de songtekst heb ik in een apart hoofdstuk 
 
 # sprint 1
 
-7 september:
+### 7 september:
 <details><summary>Lees meer</summary>
 
 <details><summary>Checkout</summary>
@@ -39,7 +39,7 @@ Deep dive Light en dark:
 
 </details>
 
-9 September:
+### 9 September:
 <details><summary>Lees meer</summary>
 
 <details><summary>Eerste schetsen en moodboards</summary>
@@ -67,7 +67,7 @@ iets met dat je naar rechts kan swipen, door de jaren heen bijvoorbeeld.
 
 </details>
 
-11 september:
+### 11 september:
 <details><summary>Lees meer</summary>
 
 <details><summary>Check out</summary>
@@ -106,7 +106,7 @@ Grid 101 + Media queries:
 
 </details>
 
-14 september:
+### 14 september:
 <details><summary>Lees meer</summary>
 
 <details><summary>Bi weekly 1</summary>  
@@ -127,7 +127,7 @@ nee
 </details>
 </details>
 
-16 september:
+### 16 september:
 <details><summary>Lees meer</summary>
 
 <details><summary>Check out</summary>
@@ -160,7 +160,7 @@ Mijn feedback was best positief, mijn idee voor de website vonden de docenten er
 
 # sprint 2:
 
-18 september:
+### 18 september:
 <details><summary>Lees meer</summary>
 
 <details><summary>Nieuw idee</summary>
@@ -189,7 +189,7 @@ Voor dit college accepteerde ik cookies vaak snel zonder echt te kijken waarvoor
 </details>
 </details>
 
-21 september:
+### 21 september:
 <details><summary>Lees meer</summary>
 
 <details><summary>Schetsen knoppen</summary>
@@ -215,7 +215,7 @@ Bij een consent component moet ik zorgen dat de gebruiker een vrije en duidelijk
 </details>
 </details>
 
-23 september: 
+### 23 september: 
 <details><summary>Lees meer</summary>
 
 <details><summary>Cookie pop up schetsen</summary>
@@ -236,7 +236,7 @@ Ik was helaas ziek.
 </details>
 </details>
 
-25 september
+### 25 september
 <details><summary>Lees meer</summary>
 
 <details><summary>Fonts en animaties</summary>
@@ -265,7 +265,7 @@ via tap, geluid en de pijltjes.
 </details>
 </details>
 
-30 september 
+### 30 september 
 <details><summary>Lees meer</summary>
 
   <details><summary>Voorstel pagina</summary>
@@ -305,7 +305,7 @@ In sprint 3 ga ik letten op mijn code en alle css bij elkaar zetten en meer info
 
 # sprint 3
 
-5 oktober
+### 5 oktober:
 <details><summary>Lees meer</summary>
 <details><summary>Cookie pop up</summary>
 <img width="1056" height="654" alt="image" src="https://github.com/user-attachments/assets/af8a3098-2ff9-4130-adcc-35386b20f4b7" />
@@ -343,7 +343,7 @@ Ik zou grootte gebruiken. Met een grote titel, kleinere tussenkoppen en nog klei
 </details>
 </details>
 
-7 oktober
+### 7 oktober
 <details><summary>Lees meer</summary>
 <details><summary>Genre pagina</summary>  
 <img width="3020" height="1694" alt="image" src="https://github.com/user-attachments/assets/f96010dd-0f38-4993-b40f-572da8156b5b" />
@@ -363,7 +363,8 @@ Hoeveel gekkigheid moet er in je werk zitten?
 Voor mij genoeg om het ontwerp een eigen karakter te geven, maar niet zoveel dat het onduidelijk wordt. Bij mijn website passen neonkleuren en beweging bij de clubsfeer, maar de tekst en navigatie moeten wel goed leesbaar blijven.
 </details>
 </details>
-9 oktober
+
+### 9 oktober:
 <details><summary>Lees meer</summary>
 
 Ik vertel in het kopje ' Song Lyrics process' nog over mijn songtekst alleen ik was op dit moment heel ziek en had ook een keelontsteking waardoor ik een beetje achterliep met de songtekst.
@@ -396,14 +397,14 @@ Ik heb een tekening gemaakt waarin wisselvallig weer te zien is, dit betekent da
 
 
 
-19 oktober 
+### 19 oktober: 
 <details><summary>Lees meer</summary>
 <details><summary>Hoe webby is mijn website?</summary>
 <img width="2092" height="1516" alt="image" src="https://github.com/user-attachments/assets/a632180b-87cc-485e-a1e3-8bf259134e73" />
 </details>
 </details>
 
-21 oktober
+### 21 oktober:
 <details><summary>Lees meer</summary>
 <details><summary>Peerfeedback</summary>
 <img width="948" height="1192" alt="image" src="https://github.com/user-attachments/assets/568bee53-c6e1-4cf5-b12c-c3106426c826" />
@@ -412,7 +413,7 @@ Na feedback heb ik nog een font toegevoegd om het leesbaarder te maken, screenre
 </details>
 </details>
 
-26 oktober
+### 26 oktober:
 <details><summary>Lees meer</summary>
  <details><summary>Hoe webby is mijn eindproduct?</summary> 
 <img width="2056" height="1496" alt="image" src="https://github.com/user-attachments/assets/176d67f1-b965-4bfa-b31f-4d0f1ce69cfc" />
