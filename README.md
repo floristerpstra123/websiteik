@@ -8,10 +8,10 @@ Ook het proces van het schrijven van de songtekst heb ik in een apart hoofdstuk 
 
 ### 2 - Lyrics process
 
-3 - Website opbouw code en vormgeving uitleg
+### 3 - Website opbouw code en vormgeving uitleg
 
 
-## 1: Process en check out vragen
+
 
 
 # sprint 1
