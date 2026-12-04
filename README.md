@@ -459,6 +459,9 @@ Ik heb gekozen voor het liedje "Let it happen" van Tame Impala omdat ik deze al 
 <img width="3024" height="4032" alt="IMG_7279" src="https://github.com/user-attachments/assets/05d39d3e-cfb8-47e8-bb47-da7af971cf02" />
 <img width="3024" height="4032" alt="IMG_7280" src="https://github.com/user-attachments/assets/72168bb8-1dfd-4952-a349-62556effb1d8" />
 <img width="3024" height="4032" alt="IMG_7281" src="https://github.com/user-attachments/assets/02d7e3b4-a69c-4561-8f1b-d53b8a42acf9" />
+<img width="992" height="1444" alt="image" src="https://github.com/user-attachments/assets/e5b62918-e780-4bc9-b382-eec7d4e0ffb6" />
+
+
 <img width="974" height="1458" alt="image" src="https://github.com/user-attachments/assets/96cdc699-8ff5-4eb3-8fb8-1452a64c00ca" />
 
 Ik heb gekozen voor het stukje
