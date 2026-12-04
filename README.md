@@ -48,7 +48,7 @@ Deep dive Light en dark:
 <img width="968" height="1040" alt="image" src="https://github.com/user-attachments/assets/0ad4411c-f9dc-4e66-b85d-9daa428c04c0" />
 <img width="935" height="674" alt="image" src="https://github.com/user-attachments/assets/34cd8b53-539f-4d7e-9aa5-44ba43780173" />
 
-Mijn idee is om een website te maken over elektronische muziek en de impact die deze muziek heeft op de wereld. Ik wil laten zien hoe elektronische muziek is ontstaan, hoe verschillende genres zich hebben ontwikkeld en hoe de muziek mensen met elkaar verbindt. Het gaat daarbij niet alleen om de muziek zelf, maar ook om de cultuur eromheen, zoals clubs, festivals en de gemeenschappen die hieruit zijn ontstaan.
+Mijn idee is om een website te maken over elektronische muziek en de impact die deze muziek heeft op de wereld. Ik wil laten zien hoe elektronische muziek is ontstaan, hoe verschillende genres zich hebben ontwikkeld en hoe de muziek mensen met elkaar verbindt. Het gaat daarbij niet alleen om de muziek zelf, maar ook om de cultuur eromheen, zoals clubs, festivals en de gemeenschappen die hieruit zijn ontstaan. 
 
 Qua vormgeving wil ik een clubachtige sfeer creëren met felle neonkleuren, bewegende teksten en vloeiende gradients. Door blur en lichteffecten te gebruiken, wil ik het gevoel van een donkere club met kleurrijke verlichting overbrengen. De beweging op de website moet aansluiten bij de energie en het ritme van elektronische muziek.
 </details>
@@ -73,7 +73,7 @@ iets met dat je naar rechts kan swipen, door de jaren heen bijvoorbeeld.
 <details><summary>Check out</summary>
   
 Welke feedback heb je gehad?
-Om voor de geschiedenis pagina voor elk jaartal een ander bijpassend thema te maken. Dus dat elke pagina echt een eigen vormgeving krijgt en je na elke scroll een ander gevoel ktijgt.
+Om voor de geschiedenis pagina voor elk jaartal een ander bijpassend thema te maken. Dus dat elke pagina echt een eigen vormgeving krijgt en je na elke scroll een ander gevoel ktijgt. 
 </details>
 
 <details><summary>Eerste ideeen</summary>
