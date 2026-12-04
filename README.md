@@ -279,9 +279,10 @@ Voor mijn voorstel pagina heb ik een afbeelding van mijn gezicht in de app halft
 </details>
 
 <details><summary>Geschiedenis pagina</summary>
+  <img width="1982" height="1444" alt="image" src="https://github.com/user-attachments/assets/58dd0710-6273-41bb-9383-9e769f1d8f18" />
 <img width="1084" height="1436" alt="image" src="https://github.com/user-attachments/assets/73c60ee2-c47f-4696-9c4f-14678c70756e" />
 <img width="3014" height="1564" alt="image" src="https://github.com/user-attachments/assets/fc227593-b608-4da4-a05d-3928ac993dd9" />
-Ik heb vandaag ook de geschiedenis pagina gemaakt. Ik wilde hier een scroll functie hebben waardoor je soortvan door de tijd heen schrolt als een tijdlijn, dus je begint bij de oorsprong en per scroll ga je verder de toekomst in. Onderin heb ik ook een lijn gemaakt wat het duidelijker maakt dat het echt een tijdlijn is. Ik wilde hier eerst een synthesizer lijn van maken die omhoog en omlaag ging maar dat vond ik toch te lastig om te coderen. Ik heb de tekst velgroen gemaakt zodat het echt een electronic vibe uitstraalt en er uitspat.
+Ik heb vandaag ook de geschiedenis pagina gemaakt. Ik wilde hier een scroll functie hebben waardoor je soortvan door de tijd heen schrolt als een tijdlijn, dus je begint bij de oorsprong en per scroll ga je verder de toekomst in. Onderin heb ik ook een lijn gemaakt wat het duidelijker maakt dat het echt een tijdlijn is. Ik wilde hier eerst een synthesizer lijn van maken die omhoog en omlaag ging of van kleur veranderden zodra je scrollde, maar dat vond ik toch te lastig om te coderen. Ik heb de tekst velgroen gemaakt zodat het echt een electronic vibe uitstraalt en er uitspat.
 </details>
 
 <details><summary>Check outr</summary>
@@ -351,6 +352,7 @@ Ik zou grootte gebruiken. Met een grote titel, kleinere tussenkoppen en nog klei
 ### 7 oktober
 <details><summary>Lees meer</summary>
 <details><summary>Genre pagina</summary>  
+  <img width="1076" height="1516" alt="image" src="https://github.com/user-attachments/assets/47d92e4b-aeee-4cea-8a01-d5adc2dbdce0" />
 <img width="3020" height="1694" alt="image" src="https://github.com/user-attachments/assets/f96010dd-0f38-4993-b40f-572da8156b5b" />
 <img width="3018" height="1718" alt="image" src="https://github.com/user-attachments/assets/0975b039-e061-410d-88dc-8c94a44ec319" />
 Ik heb de frequency/genre pagina gemaakt met een scroll functie naar beneden. Ik had al eerder gezegd dat ik dit in mijn website wilde met knoppen die je naar beneden en boven brengen. Ik heb bij elk genre een andere achtergrond vormgegeven met kleur om echt dat specifieke genre gevoel te versterken. Elke pagina heeft 3 korte tekstjes die vertellen over de oorsprong, het genre en de verbinding. Ik heb de tekst niet te moeilijk en lang gemaakt zodat mensen het kunnen en ook daadwerkelijk willen lezen. Door middel van gradients op de achtergrond heb ik ervoor gezorgd dat je bij elk genre een ander gevoel krijgt die past bij dat genre dat word uitgelegd. 
