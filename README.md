@@ -77,9 +77,7 @@ Om voor de geschiedenis pagina voor elk jaartal een ander bijpassend thema te ma
 </details>
 
 <details><summary>Eerste ideeen</summary>
-Ik ben van plan om een audio-equalizer als uitgangspunt voor mijn website te gebruiken. De verschillende knoppen leiden naar aparte pagina’s met meer informatie over mijn onderwerp. Zo krijgt de bezoeker op een interactieve manier toegang tot de inhoud en voelt de website meer als één samenhangend geheel.
-
-Met deze keuze wijk ik af van mijn oorspronkelijke idee om de vormgeving vooral te laten lijken op een club of concert. 
+Ik ben van plan om een audio-equalizer als uitgangspunt voor mijn website te gebruiken. De verschillende knoppen leiden naar aparte pagina’s met meer informatie over mijn onderwerp. Zo krijgt de bezoeker op een interactieve manier toegang tot de inhoud en voelt de website meer als één samenhangend geheel, wijk ik wel af van mijn oorspronkelijke idee om de vormgeving vooral te laten lijken op een club of concert. 
 
 
 <img width="1164" height="1360" alt="image" src="https://github.com/user-attachments/assets/e89d5e64-89aa-4c6a-8cbb-9ea900c71c36" />
@@ -170,7 +168,7 @@ Ik wil een donkere sfeer creëren die doet denken aan een club of concert. Neonk
 </details>
 
 <details><summary>Home pagina</summary>
-Ik ben begonnen met mijn home pagina, bovenaan heb ik met grid de knoppen geplaatst. In plaats van dark/light mode wil ik het day/night mode noemen om meer de club sfeer erin te brengen. Ik heb met een hover ervoor gezorgt dat de knop neon roze kleurt als de gebruiker zich op die pagina bevind, en als je over de knoppen gaat kleuren ze ook roze en gaan ze een klein beetje omhoog, hierdoor voelt de gebruiker echt interactie met de website.
+Ik ben begonnen met mijn home pagina, bovenaan heb ik met grid de knoppen geplaatst. In plaats van dark/light mode wil ik het day/night mode noemen om meer de club sfeer erin te brengen. Ik heb met een hover ervoor gezorgt dat de knop neon roze kleurt als de gebruiker zich op die pagina bevind, en als je over de knoppen gaat kleuren ze ook roze en gaan ze een klein beetje omhoog, hierdoor voelt de gebruiker echt interactie met de website en is het net alsof de lichten veller en waziger worden.
 
 <img width="2836" height="196" alt="image" src="https://github.com/user-attachments/assets/5346580b-0702-4a2b-b0ae-b03d9d55bdbc" />
 <img width="998" height="146" alt="image" src="https://github.com/user-attachments/assets/7c93742c-60b4-4589-bd3d-51c7ee419eb9" />
@@ -242,6 +240,13 @@ Ik was helaas ziek.
 <details><summary>Fonts en animaties</summary>
 <img width="2552" height="1684" alt="image" src="https://github.com/user-attachments/assets/806e38a8-6462-4a7b-a785-e121b6e0a421" />
 Ik heb een lettertype gekozen dat aansluit bij de sfeer van clubs en elektronische muziek. Daarnaast heb ik Engelse zinnen over elektronische muziek als bewegende teksten op de achtergrond geplaatst. De animaties geven de website meer dynamiek en zorgen voor een energieke, licht chaotische uitstraling. Zo sluit het ontwerp beter aan bij de sfeer die ik met mijn website wil overbrengen.
+Inspiratie:
+<img width="988" height="1438" alt="image" src="https://github.com/user-attachments/assets/c84e5be9-380d-4464-b3da-1fe962b590ff" />
+<img width="1154" height="1502" alt="image" src="https://github.com/user-attachments/assets/c4e2daaa-2675-47f3-8514-9d9b42374439" />
+<img width="1040" height="1324" alt="image" src="https://github.com/user-attachments/assets/ea3cb1f4-82d5-4f05-b70d-1cc82d2aecee" />
+
+
+
   
 <img width="1209" height="803" alt="Screenshot 2026-10-17 at 17 16 36" src="https://github.com/user-attachments/assets/858b185e-1f55-41ab-88bd-9604d42584c7" />
 Ik heb op de achtergrond gradients gezet met behulp van de deepdive die een soortvan de bewegende clublichten moeten uitstralen. De gradients en de lettertype die heen en weer bewegen zorgen echt voor een club/concert gevoel.
@@ -297,7 +302,7 @@ ALs je het toetsenbord niet kan besturen.
 
 Bij deze sprint heb ik een zon getekend die langzaam verschijnt achter de wolken. Dit betekent dat ik er eindelijk in kom en meer process begin te maken, waarin ik in de eerste sprint totaal verblind was door alle wolken is het nu allemaal een stuk meer helder.  
 
-Feedback: Ik moest de code nog flink aanpassen want die was nog niet helemaal juist, ik kreeg ook de tip om alles ccs in 1 bestand te zetten want nu is het best wel een chaos met heel bestanden, wat ook meer tijd kost. 
+Feedback: Ik moest de code nog flink aanpassen want die was nog niet helemaal juist, ik kreeg ook de tip om alles ccs in 1 bestand te zetten want nu is het best wel een chaos met heel bestanden, wat ook meer tijd kost. Mijn titel was nog iets te donker en werd hierdoor bijna onleesbaar (wat ook een beetje mijn bedoeling was) maar hierdoor konden slechtzienden het niet goed lezen.
 
 In sprint 3 ga ik letten op mijn code en alle css bij elkaar zetten en meer informatie halen uit de deep dives en deze toepassen.
 </details>
@@ -348,7 +353,7 @@ Ik zou grootte gebruiken. Met een grote titel, kleinere tussenkoppen en nog klei
 <details><summary>Genre pagina</summary>  
 <img width="3020" height="1694" alt="image" src="https://github.com/user-attachments/assets/f96010dd-0f38-4993-b40f-572da8156b5b" />
 <img width="3018" height="1718" alt="image" src="https://github.com/user-attachments/assets/0975b039-e061-410d-88dc-8c94a44ec319" />
-Ik heb de frequency/genre pagina gemaakt met een scroll functie naar beneden. Ik had al eerder gezegd dat ik dit in mijn website wilde met knoppen die je naar beneden en boven brengen. Ik heb bij elk genre een andere achtergrond vormgegeven met kleur om echt dat specifieke genre gevoel te versterken. Elke pagina heeft 3 korte tekstjes die vertellen over de oorsprong, het genre en de verbinding. Ik heb de tekst niet te moeilijk en lang gemaakt zodat mensen het kunnen en ook daadwerkelijk willen lezen. Door middel van gradients op de achtergrond heb ik ervoor gezorgd dat je bij elk genre een ander gevoel krijgt die past bij dat genre dat word uitgelegd.
+Ik heb de frequency/genre pagina gemaakt met een scroll functie naar beneden. Ik had al eerder gezegd dat ik dit in mijn website wilde met knoppen die je naar beneden en boven brengen. Ik heb bij elk genre een andere achtergrond vormgegeven met kleur om echt dat specifieke genre gevoel te versterken. Elke pagina heeft 3 korte tekstjes die vertellen over de oorsprong, het genre en de verbinding. Ik heb de tekst niet te moeilijk en lang gemaakt zodat mensen het kunnen en ook daadwerkelijk willen lezen. Door middel van gradients op de achtergrond heb ik ervoor gezorgd dat je bij elk genre een ander gevoel krijgt die past bij dat genre dat word uitgelegd. 
 </details>
   
 <details><summary>Check out</summary>
@@ -367,7 +372,7 @@ Voor mij genoeg om het ontwerp een eigen karakter te geven, maar niet zoveel dat
 ### 9 oktober:
 <details><summary>Lees meer</summary>
 
-Ik vertel in het kopje ' Song Lyrics process' nog over mijn songtekst alleen ik was op dit moment heel ziek en had ook een keelontsteking waardoor ik een beetje achterliep met de songtekst.
+Ik vertel in het kopje 'Song Lyrics process' nog over mijn songtekst alleen ik was op dit moment heel ziek en had ook een keelontsteking waardoor ik een beetje achterliep met de songtekst.
 
 <details><summary>Check out</summary>
 Welke variabelen van Seraphs gebruik je in de opmaak van je songtekst?
@@ -434,13 +439,16 @@ Mijn stickers van de expositie, ik ben super tevreden met de stickers die ik heb
 Voor de laatste dag van het blok wil ik nog kort reflecteren op dit blok.
 
 Wat ging er goed dit blok?
-Ik heb echt progressie gemaakt met code, ik vind het nog steeds lastig maar ik beheer nu wel de basics. Ik kan visueel een sterke vormgeving maken door visuele hierarchie, ritme, grid etc. Ik ben heel blij met het eindproduct dat ik heb gemaakt.
+
+Dit blok heb ik progressie geboekt op het gebied van code. Hoewel ik het nog steeds uitdagend vind, beheers ik inmiddels de basisprincipes. Daarnaast merk ik dat ik in staat ben om een sterke visuele vormgeving neer te zetten door bewust gebruik te maken van onder andere visuele hiërarchie, ritme en grid. Deze principes helpen mij om structuur en samenhang in mijn ontwerpen aan te brengen. Ik ben dan ook erg tevreden met het eindproduct dat ik heb opgeleverd.
 
 Wat ging er minder goed?
-Er was veel gebeurd naast studie waardoor ik best even achter liep met mijn schoolwerk. Ik vond het lastig om alles op tijd bij te houden. Ik vond code lastig, maar mijn klasgenoten en ander CMD leerlingen hebben mij hier goed mee geholpen. 
+
+Naast mijn studie speelde er dit blok veel, waardoor ik enige tijd achterliep met mijn schoolwerk. Ik vond het lastig om overzicht te houden en alles op tijd bij te werken. Ook het programmeren was voor mij een uitdaging. Gelukkig hebben mijn klasgenoten en andere CMD-studenten mij hier goed bij geholpen, wat ik erg heb gewaardeerd.
 
 Wat ga ik meenemen naar het volgende blok?
-Ik ga in het volgende blok op tijd beginnen, elke dag even te werken aan mijn opdracht en goed te itereren wat ik heb gedaan en wat ik heb aangepast. Ik ga beter mijn process uitleggen, omdat ik vaak hoor van docenten dat ik wat kort af ben met mijn teksten en niet heel duidelijk uitleg wat ik nou heb gedaan.
+
+In het volgende blok wil ik op tijd beginnen en elke dag even aan mijn opdracht werken, zodat ik beter op schema blijf. Daarnaast wil ik goed itereren en daarbij bijhouden wat ik heb gedaan en wat ik heb aangepast. Ook ga ik meer aandacht besteden aan het toelichten van mijn proces. Van docenten hoor ik namelijk vaak dat mijn teksten wat kort zijn en dat niet altijd duidelijk wordt wat ik precies heb gedaan. Daarom wil ik mijn stappen en keuzes uitgebreider en helderder beschrijven. Daarnaast neem ik alle visuele kennis mee die ik dit blok heb geleerd.
 
 </details>  
 </details>
@@ -451,6 +459,7 @@ Ik ga in het volgende blok op tijd beginnen, elke dag even te werken aan mijn op
 ### Let it happen - Tame Impala
 
 Ik heb gekozen voor het liedje "Let it happen" van Tame Impala omdat ik deze al kenden en heel veel heb geluisterd. Ik denk ook dat. dit liedje kwa ritme en lyrics heel cool en apart is door de elektronische geluiden. Ik was begonnen met wat schetsen te maken, ik was helaas niet op school door een keelontsteking dus had ik eerst de opdracht verkeerd begrepen en ook andere soorten lettertype geschetst. Ik heb bijvoorbeeld bij shadow een schaduw achtige font getekent en bij noise een harde bewegende font. Ik heb sommige woorden groot en hard getekent, omdat het voelde alsof de tekst  steeds luider werd en dichtrbij kwam. Ik wilde ook misschien voor het stukje "I can hear an alarm it must be morning", de tekst laten voelen alsof je daardwerkelijk wakker word, dus eerst staan alle letters en beetje scheef en steeds dichter bij het einde van de zin word je als het ware wakker en staat de tekst weer netjes en recht.
+
 <img width="3024" height="4032" alt="IMG_7273" src="https://github.com/user-attachments/assets/0d58609d-720e-4635-9d65-5ab24465496a" />
 <img width="3024" height="4032" alt="IMG_7272 (1)" src="https://github.com/user-attachments/assets/bb54f6b7-c24a-450d-aaed-11455fbaf659" />
 <img width="3024" height="4032" alt="IMG_7274" src="https://github.com/user-attachments/assets/b215e572-54c2-4b95-9469-1fb9df639041" />
@@ -632,6 +641,7 @@ Hier nog de link naar mijn codepen.
 https://www.dafont.com/theme.php?cat=302
 https://ai.google/ - Mijn AI zoekbalk staat aan in google, hieruit heb ik sommige informatie over elektronische muziek gehaald of vragen gesteld over mijn code als deze niet werkte en javascript. 
 Youtube: Op youtube heb ik nog onderzoek gedaan naar de geschiedenis van elektronische muziek.
+https://nl.pinterest.com/: Ik heb pinterest gebruikt als inspiratie bron, in mijn log staan veel afbeeldingen van pinterest.
 </details>
 
 
