@@ -170,8 +170,8 @@ Ik wil een donkere sfeer creëren die doet denken aan een club of concert. Neonk
 <details><summary>Home pagina</summary>
 Ik ben begonnen met mijn home pagina, bovenaan heb ik met grid de knoppen geplaatst. In plaats van dark/light mode wil ik het day/night mode noemen om meer de club sfeer erin te brengen. Ik heb met een hover ervoor gezorgt dat de knop neon roze kleurt als de gebruiker zich op die pagina bevind, en als je over de knoppen gaat kleuren ze ook roze en gaan ze een klein beetje omhoog, hierdoor voelt de gebruiker echt interactie met de website en is het net alsof de lichten veller en waziger worden.
 
-<img width="2836" height="196" alt="image" src="https://github.com/user-attachments/assets/5346580b-0702-4a2b-b0ae-b03d9d55bdbc" />
-<img width="998" height="146" alt="image" src="https://github.com/user-attachments/assets/7c93742c-60b4-4589-bd3d-51c7ee419eb9" />
+<img width="2962" height="166" alt="image" src="https://github.com/user-attachments/assets/26e33a45-c49c-47d3-a08a-b8117f29ce00" />
+
 </details>
 
 
@@ -278,6 +278,8 @@ Voor mijn voorstel pagina heb ik een afbeelding van mijn gezicht in de app halft
   <img width="1982" height="1444" alt="image" src="https://github.com/user-attachments/assets/58dd0710-6273-41bb-9383-9e769f1d8f18" />
 <img width="1084" height="1436" alt="image" src="https://github.com/user-attachments/assets/73c60ee2-c47f-4696-9c4f-14678c70756e" />
 <img width="3014" height="1564" alt="image" src="https://github.com/user-attachments/assets/fc227593-b608-4da4-a05d-3928ac993dd9" />
+  <img width="2134" height="142" alt="image" src="https://github.com/user-attachments/assets/6670549a-4758-4854-8695-b459544b0a92" />
+
 Ik heb vandaag ook de geschiedenis pagina gemaakt. Ik wilde hier een scroll functie hebben waardoor je soortvan door de tijd heen schrolt als een tijdlijn, dus je begint bij de oorsprong en per scroll ga je verder de toekomst in. Onderin heb ik ook een lijn gemaakt wat het duidelijker maakt dat het echt een tijdlijn is. Ik wilde hier eerst een synthesizer lijn van maken die omhoog en omlaag ging of van kleur veranderden zodra je scrollde, maar dat vond ik toch te lastig om te coderen. Ik heb de tekst velgroen gemaakt zodat het echt een electronic vibe uitstraalt en er uitspat.
 </details>
 
@@ -419,7 +421,7 @@ Ik heb een tekening gemaakt waarin wisselvallig weer te zien is, dit betekent da
 <details><summary>Peerfeedback</summary>
 <img width="948" height="1192" alt="image" src="https://github.com/user-attachments/assets/568bee53-c6e1-4cf5-b12c-c3106426c826" />
 <img width="1012" height="748" alt="image" src="https://github.com/user-attachments/assets/479966b8-6783-4088-8c85-043b97218902" />
-Na feedback heb ik nog een font toegevoegd om de tekst leesbaarder te maken, de screenreader gefixt, home pagina responsive gemaakt en de dark/light mode gefixt.
+Na feedback heb ik nog een font toegevoegd om de tekst leesbaarder te maken, de screenreader gefixt, home pagina responsive gemaakt en de dark/light mode gefixt. 
 </details>
 </details>
 
@@ -484,11 +486,9 @@ Ik heb gekozen voor het liedje "Let it happen" van Tame Impala omdat ik deze al 
 
 Ik heb gekozen voor het stukje
 All this running around, bearing down on my shoulders
-I can hear an alarm it must be morning.
+I can hear an alarm it must be morning. De schets met de golfachtige vorm sprak mij het meeste aan, omdat het past bij hoe de muziek voor mij klinkt: niet als een rechte lijn, maar als iets dat om je heen beweegt. Door de tekst zo te plaatsen, volgt je blik die beweging tijdens het lezen.
 
 Toen ik naar het nummer luisterde, kreeg ik het gevoel van omvallen en weer opstaan. De muziek wordt langzaam luider en duidelijker. Bij het woord ‘morning’ voelde het voor mij alsof je echt wakker wordt. Dat gevoel wilde ik terug laten komen in de tekst. De woorden worden eerst steeds kleiner en aan het einde weer groter, alsof je langzaam wakker wordt en alles weer duidelijker ziet.
-
-De woorden staan in een golfachtige vorm. Dat past bij hoe de muziek voor mij klinkt: niet als een rechte lijn, maar als iets dat om je heen beweegt. Door de tekst zo te plaatsen, volgt je blik die beweging tijdens het lezen.
 
 Vier losse woorden hebben een eigen animatie, gebaseerd op hoe ze klinken of wat ze betekenen:
 
@@ -497,6 +497,29 @@ Vier losse woorden hebben een eigen animatie, gebaseerd op hoe ze klinken of wat
 ‘Alarm’ trilt snel heen en weer. Het woord trekt daardoor meteen de aandacht, net zoals een alarm je uit je slaap haalt.
 ‘Morning’ verschijnt langzaam en beweegt iets omhoog. Dit is het einde van de beweging: alsof je wakker wordt en de ochtend langzaam tot je doordringt.
 De animaties zijn dus niet alleen toegevoegd om de pagina te laten bewegen. Elk woord heeft een eigen beweging die aansluit op mijn gevoel bij de muziek of op de betekenis van het woord.
+
+code: 
+Opbouw in HTML
+
+De tekst staat in main. De eerste drie woorden vormen de h1, daarna heeft elk woord een eigen p. Daardoor kan ik ieder woord apart plaatsen en vormgeven.
+
+Plaatsing en grootte
+
+main heeft position: relative en de woorden hebben position: absolute. Met top en left geef ik elk woord een eigen plek, zodat een golvende route ontstaat. Met :nth-of-type() selecteer ik de woorden afzonderlijk.
+
+Door container-type: inline-size en de eenheid cqw schalen de letters mee met de breedte van main. De woorden worden richting het midden van de tweede regel kleiner en daarna steeds groter. ‘Morning’ is het grootst en staat cursief, alsof je langzaam wakker wordt.
+
+Animaties
+
+Vier woorden bewegen, elk met eigen @keyframes:
+
+Around (omvallen): kantelt met rotate(), veert iets terug en komt weer overeind. transform-origin: left bottom zorgt dat het woord vanaf de linkeronderhoek valt. De animatie blijft herhalen.
+Shoulders (zakken): zakt één keer naar beneden door top te veranderen. Door forwards blijft het daar staan.
+Alarm (trillen): beweegt snel heen en weer met translateX() en rotate(), in een herhaling van 0,15 seconde.
+Morning (verschijnen): verschijnt na 2 seconden en schuift in 3 seconden omhoog terwijl de opacity van 0 naar 1 gaat.
+Minder beweging
+
+Met prefers-reduced-motion zijn de animaties van ‘shoulders’ en ‘alarm’ uitgeschakeld voor bezoekers die minder beweging willen.
 
 </details>
 
