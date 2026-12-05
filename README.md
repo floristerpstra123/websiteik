@@ -192,7 +192,7 @@ Voor dit college accepteerde ik cookies vaak snel zonder echt te kijken waarvoor
 
 <details><summary>Schetsen knoppen</summary>
 <img width="2082" height="1522" alt="image" src="https://github.com/user-attachments/assets/187e6917-3f69-439c-adfb-21d676db0f26" />
-Ik wil in mijn website knoppen hebben waarmee je naar beneden en boven kan scrollen en steeds in een andere sfeer beland.
+Ik wil in mijn website knoppen hebben waarmee je naar beneden en boven kan scrollen en steeds in een andere sfeer beland, net aslof de gebruiker zich steeds in een andere ruimte bevind.
 </details>
 
 <details><summary>Check out</summary>
@@ -239,17 +239,13 @@ Ik was helaas ziek.
 
 <details><summary>Fonts en animaties</summary>
 <img width="2552" height="1684" alt="image" src="https://github.com/user-attachments/assets/806e38a8-6462-4a7b-a785-e121b6e0a421" />
-Ik heb een lettertype gekozen dat aansluit bij de sfeer van clubs en elektronische muziek. Daarnaast heb ik Engelse zinnen over elektronische muziek als bewegende teksten op de achtergrond geplaatst. De animaties geven de website meer dynamiek en zorgen voor een energieke, licht chaotische uitstraling. Zo sluit het ontwerp beter aan bij de sfeer die ik met mijn website wil overbrengen.
+Ik heb een lettertype gekozen dat aansluit bij de sfeer van clubs en elektronische muziek. Daarnaast heb ik Engelse zinnen over elektronische muziek als bewegende teksten op de achtergrond geplaatst. De animaties geven de website meer dynamiek en zorgen voor een energieke, licht chaotische uitstraling. Zo sluit het ontwerp beter aan bij de sfeer die ik met mijn website wil overbrengen. Ik heb op de achtergrond gradients gezet met behulp van de deepdive die een soortvan de bewegende clublichten moeten uitstralen. De gradients en de lettertype die heen en weer bewegen zorgen echt voor een club/concert gevoel, ik wilde dat de gradients over de titel heen gingen en dat je hierdoor mijn naam tevoorschijn zag komen. 
 Inspiratie:
 <img width="988" height="1438" alt="image" src="https://github.com/user-attachments/assets/c84e5be9-380d-4464-b3da-1fe962b590ff" />
 <img width="1154" height="1502" alt="image" src="https://github.com/user-attachments/assets/c4e2daaa-2675-47f3-8514-9d9b42374439" />
-<img width="1040" height="1324" alt="image" src="https://github.com/user-attachments/assets/ea3cb1f4-82d5-4f05-b70d-1cc82d2aecee" />
-
-
-
-  
+<img width="1040" height="1324" alt="image" src="https://github.com/user-attachments/assets/ea3cb1f4-82d5-4f05-b70d-1cc82d2aecee" />  
 <img width="1209" height="803" alt="Screenshot 2026-10-17 at 17 16 36" src="https://github.com/user-attachments/assets/858b185e-1f55-41ab-88bd-9604d42584c7" />
-Ik heb op de achtergrond gradients gezet met behulp van de deepdive die een soortvan de bewegende clublichten moeten uitstralen. De gradients en de lettertype die heen en weer bewegen zorgen echt voor een club/concert gevoel.
+
 </details>
 
 
@@ -275,7 +271,7 @@ via tap, geluid en de pijltjes.
 
   <details><summary>Voorstel pagina</summary>
 <img width="3024" height="1556" alt="image" src="https://github.com/user-attachments/assets/6eae49c1-3d68-41c3-95d5-23911848ebde" />
-Voor mijn voorstel pagina heb ik een afbeelding van mijn gezicht in de app halftone gezet en met een stippen filter mijn gezicht bewerkt, hierdoor kreeg het een mysterieuze uitstraling. Voor de lettertype heb ik AlteHaasGrotesk gebruikt zodat de tekst leesbaar blijft en er niet te chaotisch uitziet. Ik heb met grid alles op de juiste plek gezet. 
+Voor mijn voorstel pagina heb ik een afbeelding van mijn gezicht in de app halftone gezet en met een stippen filter mijn gezicht bewerkt, hierdoor kreeg het een mysterieuze en cubachtige uitstraling. Voor de lettertype heb ik AlteHaasGrotesk gebruikt zodat de tekst leesbaar blijft en er niet te chaotisch uitziet. Ik heb met grid alles op de juiste plek gezet. 
 </details>
 
 <details><summary>Geschiedenis pagina</summary>
@@ -317,9 +313,15 @@ In sprint 3 ga ik letten op mijn code en alle css bij elkaar zetten en meer info
 <img width="1056" height="654" alt="image" src="https://github.com/user-attachments/assets/af8a3098-2ff9-4130-adcc-35386b20f4b7" />
 <img width="438" height="226" alt="image" src="https://github.com/user-attachments/assets/ceb854c6-b490-43cd-a291-f996c9604ae4" />
 
-Ik heb een cookie pop up toegevoegd aan de home pagina, ik gebruik alleen geen externe links dus je kunt de cookies alleen accepteren. Zodra je het hebt geaccepteerd verdwijnt de cookie pop up van scherm. 
+Ik heb een cookie pop up toegevoegd aan de home pagina, ik gebruik alleen geen externe links dus je kunt de cookies alleen accepteren. Zodra je het hebt geaccepteerd verdwijnt de cookie pop up van scherm. De pop up verschijnt klein en duidelijk in de rechterhoek van het scherm, in dezelfde stijl als de rest van de website.
+
+Na de feedback van de vorige sprint heb ik er toch voor gekozen om de css bestanden apart te houden, omdat alles nu al werkten en het anders te veel tijd in beslag ging nemen en wellicht de code kon verpesten.
 </details>
 
+<details><summary>Titel</summary>
+Ik heb mijn titel veranderd naar "Electronic music' explained by Floris Terpstra." in plaats van alleen mijn naam omdat de website niet over mij gaat maar over elektronische muziek dat door mij is uitgelegd. Ik heb ook de tekst wit gemaakt, omdat ik na de vorig feedback kreeg te horen dat mijn tekst niet leesbaar was. Op de lichte versie word mijn titel nu dus juist zwart.
+  
+</details>
 <details><summary>Check out</summary>
 Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
 Kerning: de ruimte tussen twee specifieke letters aanpassen, bijvoorbeeld tussen de A en V.
@@ -408,6 +410,7 @@ Ik heb een tekening gemaakt waarin wisselvallig weer te zien is, dit betekent da
 <details><summary>Lees meer</summary>
 <details><summary>Hoe webby is mijn website?</summary>
 <img width="2092" height="1516" alt="image" src="https://github.com/user-attachments/assets/a632180b-87cc-485e-a1e3-8bf259134e73" />
+  Door het webby formulier kwam ik erachter dat ik nog de screenreader, light/dark mode en cookie pop up moest fixen en de gradients groter maken. Mijn light/dark mode werkten nog niet op elke pagina.
 </details>
 </details>
 
@@ -416,7 +419,7 @@ Ik heb een tekening gemaakt waarin wisselvallig weer te zien is, dit betekent da
 <details><summary>Peerfeedback</summary>
 <img width="948" height="1192" alt="image" src="https://github.com/user-attachments/assets/568bee53-c6e1-4cf5-b12c-c3106426c826" />
 <img width="1012" height="748" alt="image" src="https://github.com/user-attachments/assets/479966b8-6783-4088-8c85-043b97218902" />
-Na feedback heb ik nog een font toegevoegd om het leesbaarder te maken, screenreader gefixt, home pagina responsive gemaakt en de dark/light mode gefixt.
+Na feedback heb ik nog een font toegevoegd om de tekst leesbaarder te maken, de screenreader gefixt, home pagina responsive gemaakt en de dark/light mode gefixt.
 </details>
 </details>
 
