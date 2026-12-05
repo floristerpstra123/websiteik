@@ -168,7 +168,7 @@ Ik wil een donkere sfeer creëren die doet denken aan een club of concert. Neonk
 </details>
 
 <details><summary>Home pagina</summary>
-Ik ben begonnen met mijn home pagina, bovenaan heb ik met grid de knoppen geplaatst. In plaats van dark/light mode wil ik het day/night mode noemen om meer de club sfeer erin te brengen. Ik heb met een hover ervoor gezorgt dat de knop neon roze kleurt als de gebruiker zich op die pagina bevind, en als je over de knoppen gaat kleuren ze ook roze en gaan ze een klein beetje omhoog, hierdoor voelt de gebruiker echt interactie met de website en is het net alsof de lichten veller en waziger worden.
+Ik ben begonnen met mijn home pagina, bovenaan heb ik met grid de knoppen geplaatst. In plaats van dark/light mode wil ik het day/night mode noemen om meer de club sfeer erin te brengen. Ik heb met een hover ervoor gezorgt dat de knop neon roze kleurt als de gebruiker zich op die pagina bevind, en als je over de knoppen gaat, kleuren ze ook roze en gaan ze een klein beetje omhoog, hierdoor voelt de gebruiker echt interactie met de website en is het net alsof de lichten veller en waziger worden.
 
 <img width="2962" height="166" alt="image" src="https://github.com/user-attachments/assets/26e33a45-c49c-47d3-a08a-b8117f29ce00" />
 
