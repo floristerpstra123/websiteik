@@ -412,7 +412,7 @@ Ik heb een tekening gemaakt waarin wisselvallig weer te zien is, dit betekent da
 <details><summary>Lees meer</summary>
 <details><summary>Hoe webby is mijn website?</summary>
 <img width="2092" height="1516" alt="image" src="https://github.com/user-attachments/assets/a632180b-87cc-485e-a1e3-8bf259134e73" />
-  Door het webby formulier kwam ik erachter dat ik nog de screenreader, light/dark mode en cookie pop up moest fixen en de gradients groter maken. Mijn light/dark mode werkten nog niet op elke pagina.
+  Door het webby formulier kwam ik erachter dat ik nog de screenreader, light/dark mode en cookie pop up moest fixen en de gradients groter maken. Mijn light/dark mode werkten nog niet op elke pagina. De cookie pop up had een typfout in de code waardoor deze niet werkten, maar die heb ik gelijk gefixt. 
 </details>
 </details>
 
