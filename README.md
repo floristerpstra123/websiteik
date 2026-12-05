@@ -465,7 +465,7 @@ In het volgende blok wil ik op tijd beginnen en elke dag even aan mijn opdracht 
 <details><summary>Lees meer</summary>
 ### Let it happen - Tame Impala
 
-Ik heb gekozen voor het liedje "Let it happen" van Tame Impala omdat ik deze al kenden en heel veel heb geluisterd. Ik denk ook dat. dit liedje kwa ritme en lyrics heel cool en apart is door de elektronische geluiden. Ik was begonnen met wat schetsen te maken, ik was helaas niet op school door een keelontsteking dus had ik eerst de opdracht verkeerd begrepen en ook andere soorten lettertype geschetst. Ik heb bijvoorbeeld bij shadow een schaduw achtige font getekent en bij noise een harde bewegende font. Ik heb sommige woorden groot en hard getekent, omdat het voelde alsof de tekst  steeds luider werd en dichtrbij kwam. Ik wilde ook misschien voor het stukje "I can hear an alarm it must be morning", de tekst laten voelen alsof je daardwerkelijk wakker word, dus eerst staan alle letters en beetje scheef en steeds dichter bij het einde van de zin word je als het ware wakker en staat de tekst weer netjes en recht.
+Ik heb gekozen voor het liedje "Let it happen" van Tame Impala omdat ik deze al kenden en heel veel heb geluisterd. Ik denk ook dat dit liedje kwa ritme en lyrics heel cool en apart is door de elektronische geluiden. Ik was begonnen met wat schetsen te maken, ik was helaas niet op school door een keelontsteking dus had ik eerst de opdracht verkeerd begrepen en ook andere soorten lettertype geschetst. Ik heb bijvoorbeeld bij shadow een schaduw achtige font getekent en bij noise een harde bewegende font. Ik heb sommige woorden groot en hard getekent, omdat het voelde alsof de tekst  steeds luider werd en dichtrbij kwam. Ik wilde ook misschien voor het stukje "I can hear an alarm it must be morning", de tekst laten voelen alsof je daardwerkelijk wakker word, dus eerst staan alle letters en beetje scheef en steeds dichter bij het einde van de zin word je als het ware wakker en staat de tekst weer netjes en recht.
 
 <img width="3024" height="4032" alt="IMG_7273" src="https://github.com/user-attachments/assets/0d58609d-720e-4635-9d65-5ab24465496a" />
 <img width="3024" height="4032" alt="IMG_7272 (1)" src="https://github.com/user-attachments/assets/bb54f6b7-c24a-450d-aaed-11455fbaf659" />
@@ -493,9 +493,16 @@ Toen ik naar het nummer luisterde, kreeg ik het gevoel van omvallen en weer opst
 Vier losse woorden hebben een eigen animatie, gebaseerd op hoe ze klinken of wat ze betekenen:
 
 ‘Around’ kantelt langzaam en veert een beetje terug. Tijdens het luisteren klonk dit woord voor mij alsof het omviel. De animatie maakt dat gevoel zichtbaar.
+<img width="712" height="330" alt="image" src="https://github.com/user-attachments/assets/d8a1586b-6afb-4fb3-a97f-8ef15d997389" />
+
 ‘Shoulders’ zakt naar beneden. Dit verwijst naar het gevoel van gewicht op je schouders, alsof er iets op je drukt.
+<img width="518" height="586" alt="image" src="https://github.com/user-attachments/assets/54b4409a-d0e3-47b5-b2ea-b04ac5b6be97" />
+
 ‘Alarm’ trilt snel heen en weer. Het woord trekt daardoor meteen de aandacht, net zoals een alarm je uit je slaap haalt.
-‘Morning’ verschijnt langzaam en beweegt iets omhoog. Dit is het einde van de beweging: alsof je wakker wordt en de ochtend langzaam tot je doordringt.
+‘Morning’ verschijnt langzaam en beweegt iets omhoog. Dit is het einde van de beweging: alsof je wakker wordt en de ochtend langzaam tot je doordringt. 
+<img width="1190" height="322" alt="image" src="https://github.com/user-attachments/assets/70f3cc44-5287-4497-b234-f53ba8ad8f7d" />
+<img width="1028" height="326" alt="image" src="https://github.com/user-attachments/assets/487ecb67-3e4a-490a-ae85-5745c3e23b32" />
+
 De animaties zijn dus niet alleen toegevoegd om de pagina te laten bewegen. Elk woord heeft een eigen beweging die aansluit op mijn gevoel bij de muziek of op de betekenis van het woord.
 
 code: 
