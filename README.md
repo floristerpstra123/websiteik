@@ -447,7 +447,7 @@ Voor de laatste dag van het blok wil ik nog kort reflecteren op dit blok.
 
 Wat ging er goed dit blok?
 
-Dit blok heb ik progressie geboekt op het gebied van code. Hoewel ik het nog steeds uitdagend vind, beheers ik inmiddels de basisprincipes. Daarnaast merk ik dat ik in staat ben om een sterke visuele vormgeving neer te zetten door bewust gebruik te maken van onder andere visuele hiërarchie, ritme en grid. Deze principes helpen mij om structuur en samenhang in mijn ontwerpen aan te brengen. Ik ben dan ook erg tevreden met het eindproduct dat ik heb opgeleverd.
+Dit blok heb ik progressie geboekt op het gebied van code. Hoewel ik het nog steeds uitdagend vind, beheers ik inmiddels de basisprincipes. Daarnaast merk ik dat ik in staat ben om een sterke visuele vormgeving neer te zetten door bewust gebruik te maken van onder andere visuele hiërarchie, ritme en grid. Deze principes helpen mij om structuur en samenhang in mijn ontwerpen aan te brengen. Ik ben dan ook erg tevreden met het eindproduct dat ik heb opgeleverd. Aan het begin van het blok had ik gezegd dat ik echt een website wilde maken dat voelde alsof de gebruiker zich bevond in een club of concert door beweging, kleuren en animaties, voor mijn gevoel is dit echt gelukt.
 
 Wat ging er minder goed?
 
